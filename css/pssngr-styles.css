@@ -1,0 +1,61 @@
+/* PSSNGR Record Label - Custom Styles
+ * https://pssngr.dance/
+ */
+
+/* CRT Scan Lines Effect */
+.text-scanlines {
+  position: relative;
+}
+
+.text-scanlines::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 3px;
+  z-index: 1000;
+  pointer-events: none;
+  animation: flicker 0.3s infinite;
+}
+
+/* Button Links */
+.button-link {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  transform: scale(1.07);
+  color: #ff0000;
+  background-color: #f0f0f0;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.button-link:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Lightbox Overrides */
+.w-lightbox-backdrop {
+  background: rgba(51, 255, 102, 0.2) !important;
+}
+
+.w-lightbox-caption {
+  color: #33ff66 !important;
+  text-align: center !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+}
+
+.w-lightbox-close {
+  color: #33ff66 !important;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
